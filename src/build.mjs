@@ -66,7 +66,8 @@ for (const en of [false, true]) {
     const url = site + dir;
     const title = project ? `${project.title} · Clistenys Eduardo` : `Clistenys Eduardo · ${t('Desenvolvedor de jogos', 'Game Developer')} | Unity & C#`;
     const description = escape(project ? local(project.summary) : t('Portfólio de Clistenys Eduardo. Jogos, simulações e experiências em realidade virtual com Unity e C#.', 'Game development portfolio of Clistenys Eduardo. Games, simulations and virtual reality experiences in Unity and C#.'));
-    const preview = site + (project ? imagePath(project) : 'assets/estudio.webp');
+    const preview = site + (project ? imagePath(project) : t('assets/clistenys-pt.jpg','assets/clistenys-en.jpg'));
+    const previewAlt = t('Clistenys Eduardo, desenvolvedor de jogos, e sua bancada em pixel art.', 'Clistenys Eduardo, game developer, and his pixel art desk.');
     const jump = project ? '../' + home : '';
     const html = `<!doctype html>
 <html lang="${t('pt-BR','en')}" data-theme="${theme}" style="--fundo:${bg};--acento:${primary};--acento-claro:${highlight}">
@@ -85,7 +86,13 @@ for (const en of [false, true]) {
 <meta property="og:url" content="${url + home}">
 <meta property="og:title" content="${escape(title)}">
 <meta property="og:description" content="${description}">
-<meta property="og:image" content="${preview}">
+<meta property="og:image" content="${preview}">${project ? '' : `
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${previewAlt}">
+<meta name="twitter:image" content="${preview}">
+<meta name="twitter:image:alt" content="${previewAlt}">`}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}assets/controle.svg">
 <link rel="preload" href="${base}sphirit/assets/fonts/Tiny5-Regular.ttf" as="font" type="font/ttf" crossorigin>
