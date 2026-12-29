@@ -17,7 +17,7 @@
     return e;
   }
 
-  function entry(item, preview) {
+  function entry(item) {
     var txt = item[pt ? "pt" : "en"];
     var date = new Date(item.d + "T00:00:00Z");
     var art = el("article", "log-day");
@@ -26,18 +26,18 @@
     art.appendChild(time);
     art.appendChild(el("h3", "log-title", txt.t));
     var ul = el("ul", "perks");
-    txt.i.forEach(function (line) { ul.appendChild(el("li", "", pt && preview ? "Lorem ipsum dolor sit amet, consectetur adipiscing elit." : line)); });
+    txt.i.forEach(function (line) { ul.appendChild(el("li", "", line)); });
     art.appendChild(ul);
     return art;
   }
 
-  (location.protocol === "file:" ? Promise.resolve(window.sphiritOffline.devlog) : fetch(root + "assets/devlog.json?v=oct30").then(function (r) { return r.json(); }))
+  (location.protocol === "file:" ? Promise.resolve(window.sphiritOffline.devlog) : fetch(root + "assets/devlog.json?v=guide2").then(function (r) { return r.json(); }))
     .then(function (log) {
       log.sort(function (a, b) { return a.d < b.d ? 1 : -1; });
       boxes.forEach(function (box) {
         var limit = parseInt(box.dataset.limit, 10);
         if (limit) {
-          log.slice(0, limit).forEach(function (item) { box.appendChild(entry(item, true)); });
+          log.slice(0, limit).forEach(function (item) { box.appendChild(entry(item)); });
         } else {
           var current = "";
           log.forEach(function (item) {

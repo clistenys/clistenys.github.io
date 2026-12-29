@@ -30,10 +30,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="assets/fonts/space.css">
-<link rel="stylesheet" href="style.css?v=hero-glow">
+<link rel="stylesheet" href="style.css?v=guide2">
 <script src="boot.js?v=36"></script>
 
-<script src="offline-data.js?v=oct30"></script>
+<script src="offline-data.js?v=guide2"></script>
 </head>
 <body>
 <div class="site-intro" id="intro" aria-hidden="true">
@@ -49,11 +49,12 @@
 <a class="skip" href="#sphirits">Skip to content</a>
 
 <header class="nav" data-enter="down">
+  <a class="portfolio-back" href="../en.html#projetos" aria-label="Portfolio"><span aria-hidden="true">&lt;</span> <span>Portfolio</span></a>
   <a class="brand" href="#top" aria-label="Sphirit, back to top"><img class="header-wordmark" src="assets/logo/wordmark.png" alt="Sphirit"></a>
   <nav aria-label="Sections" data-glow>
     <a class="btn btn-ghost" href="#sphirits">Sphirits</a>
     <a class="btn btn-ghost" href="#cards">Cards</a>
-    <a class="btn btn-ghost" href="#modes">Modes</a>
+    <a class="btn btn-ghost" href="#modes">Battle</a>
     <a class="btn btn-ghost" href="#devlog">Devlog</a>
   </nav>
   <a class="btn btn-ghost btn-lang" href="./" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português">PT</a>
@@ -72,8 +73,8 @@
 
     <div class="hero-grid">
       <figure class="screen" data-enter style="--i:4">
-        <div class="sel"><video id="trailer" src="assets/video/sphirit-teaser.mp4" poster="assets/video/sphirit-teaser.jpg" autoplay muted loop playsinline aria-label="Sphirit teaser"></video></div>
-        <figcaption class="trailer-cap"><span>Gameplay trailer, recorded in-game.</span><button class="btn btn-ghost" id="sound" aria-pressed="false">Sound off</button></figcaption>
+        <div class="sel"><video id="trailer" src="assets/video/sphirit-teaser.mp4" poster="assets/video/sphirit-teaser.jpg" muted loop playsinline aria-label="Sphirit teaser"></video></div>
+        <figcaption class="trailer-cap"><span>Sphirit official teaser · Mixed Pixels</span><button class="btn btn-ghost" id="sound" aria-pressed="false">Sound off</button></figcaption>
       </figure>
 
       <div class="hero-menu" data-group="hero">
@@ -82,11 +83,11 @@
           <strong class="tile-title">Steam</strong>
           <span class="tile-sub">View Sphirit on the store</span>
         </a>
-        <p class="lede" data-enter style="--i:6">Chess where every army casts spells. Classic rules, plus HP, mana and four maneuvers for each army.</p>
+        <p class="lede" data-enter style="--i:6">Build your team, summon Sphirits and use skill cards to control the battlefield in this turn-based tactical RPG for PC.</p>
         <div class="tile-row" data-enter style="--i:7">
           <a class="tile" href="#sphirits"><span class="px" data-icon="estrela"></span><span class="tile-name">Sphirits</span></a>
           <a class="tile" href="#cards"><span class="px" data-icon="livro"></span><span class="tile-name">Cards</span></a>
-          <a class="tile" href="https://www.instagram.com/kdclistenys/" target="_blank" rel="noopener"><span class="px" data-icon="globo"></span><span class="tile-name">Devlog</span></a>
+          <a class="tile" href="#devlog"><span class="px" data-icon="globo"></span><span class="tile-name">Devlog</span></a>
         </div>
       </div>
     </div>
@@ -102,7 +103,7 @@
     <div class="cards" role="tablist" aria-label="Sphirits"></div>
     <div class="army panel" role="tabpanel" id="spirits-panel">
       <div class="army-copy"><p class="label"></p><h3 class="title"></h3><p class="description"></p><ol class="slots"></ol></div>
-      <figure class="screen army-screen"><video muted loop playsinline autoplay></video><figcaption></figcaption></figure>
+      <figure class="screen army-screen"><video muted loop playsinline></video><figcaption></figcaption></figure>
     </div>
   </section>
 
@@ -112,40 +113,36 @@
     <div class="cards" role="tablist" aria-label="Cards"></div>
     <div class="army panel" role="tabpanel" id="cards-panel">
       <div class="army-copy"><p class="label"></p><h3 class="title"></h3><p class="description"></p><ol class="slots"></ol></div>
-      <figure class="screen army-screen"><video muted loop playsinline autoplay></video><figcaption></figcaption></figure>
+      <figure class="screen army-screen"><video muted loop playsinline></video><figcaption></figcaption></figure>
     </div>
   </section>
 
-  <!-- MODES -->
   <section class="section" id="modes">
     <header class="head">
-      <p class="label">Ways to play</p>
-      <h2 class="title">Modes</h2>
+      <p class="label">Turn-based duels</p>
+      <h2 class="title">How to play</h2>
       <span class="bar" aria-hidden="true"></span>
     </header>
     <div class="modes" data-group="modes">
       <article class="tile mode" tabindex="0">
-        <span class="px" data-icon="globo"></span>
-        <h3 class="tile-name">Online</h3>
-        <p class="tile-sub">Queue for a match on the full board or the 5x5 Mini. Online games are worth coins and rating.</p>
+        <span class="px" data-icon="livro"></span>
+        <h3 class="tile-name">School life</h3>
+        <p class="tile-sub">You join a school where Sphirits are part of everyday life, from training to competitions.</p>
       </article>
       <article class="tile mode" tabindex="0">
         <span class="px" data-icon="pessoas"></span>
-        <h3 class="tile-name">Invite a friend</h3>
-        <p class="tile-sub">Open a room and send your friend its 6-letter code.</p>
+        <h3 class="tile-name">Your team</h3>
+        <p class="tile-sub">Mix roles and elements. Lumibun can heal an ally while Aivalf hits several enemies at once.</p>
       </article>
       <article class="tile mode" tabindex="0">
-        <span class="px" data-icon="robo"></span>
-        <h3 class="tile-name">Duel against Ater</h3>
-        <p class="tile-sub">Five levels, from Basic to Intelligent, on the full board or the Mini.</p>
-        <span class="levels" aria-label="Bot levels one to five">
-          <img src="assets/sprites/NIVEL_BOT_1.png" alt=""><img src="assets/sprites/NIVEL_BOT_2.png" alt=""><img src="assets/sprites/NIVEL_BOT_3.png" alt=""><img src="assets/sprites/NIVEL_BOT_4.png" alt=""><img src="assets/sprites/NIVEL_BOT_5.png" alt="">
-        </span>
+        <span class="px" data-icon="controle"></span>
+        <h3 class="tile-name">Positioning</h3>
+        <p class="tile-sub">Each creature can move a set number of tiles. Check the range of its attacks before moving forward.</p>
       </article>
       <article class="tile mode" tabindex="0">
-        <span class="px" data-icon="livro"></span>
-        <h3 class="tile-name">Learn</h3>
-        <p class="tile-sub">Lessons that start with how each piece moves and go all the way to tactics, mates and maneuvers.</p>
+        <span class="px" data-icon="estrela"></span>
+        <h3 class="tile-name">Field cards</h3>
+        <p class="tile-sub">Volcanic Eruption boosts Fire attack and weakens Forest attack. Choose which creatures fall inside its area.</p>
       </article>
     </div>
   </section>
@@ -157,23 +154,24 @@
       <h2 class="title">Made in the open</h2>
       <span class="bar" aria-hidden="true"></span>
     </header>
-    <p class="intro">What I built on the game, day by day.</p>
+    <p class="intro">Follow updates to the battle guide and watch Sphirit at Monster Taming Direct 2025.</p>
     <div class="log" data-devlog data-limit="3" aria-busy="true"></div>
     <div class="log-more">
-      <a class="btn btn-ghost" href="devlog.html">See every day</a>
+      <a class="btn btn-ghost" href="https://youtu.be/Fe0pgU-LvDM?t=108">Monster Taming Direct 2025</a>
+      <a class="btn btn-ghost" href="devlog.html">Open devlog</a>
       <a class="btn btn-ghost" href="https://www.instagram.com/kdclistenys/" target="_blank" rel="noopener">Follow on Instagram</a>
     </div>
   </section>
 
   <!-- PRE-ALPHA ACCESS -->
   <section class="section final" id="access"><a class="btn btn-cta btn-big" href="https://discord.gg/fw2g4bcTnd" target="_blank" rel="noopener noreferrer">Join Discord</a></section>
-  <p class="page-end"><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="./" hreflang="pt-BR" lang="pt-BR">Ver em português</a></p>
+  <p class="page-end"><a href="../en.html#projetos">Portfolio</a><span aria-hidden="true">·</span><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="./" hreflang="pt-BR" lang="pt-BR">Ver em português</a></p>
 </main>
 
 
 
 <script src="battle-data.js?v=guide1"></script>
-<script src="app.js?v=playable1"></script>
-<script src="devlog.js?v=oct30"></script>
+<script src="app.js?v=guide2"></script>
+<script src="devlog.js?v=guide2"></script>
 </body>
 </html>

@@ -183,7 +183,7 @@ matchMedia("(resolution: 1dppx)").addEventListener?.("change", snapAll);   // wi
 // reduced-motion visitors never get it: then the clip shows a play button instead
 // of sitting frozen.
 function tryPlay(v) {
-  if (reduced) { showTap(v); return; }
+  if (reduced) { if (v.paused) showTap(v); return; }
   const p = v.play();
   if (p) p.then(() => hideTap(v)).catch(() => showTap(v));
 }
@@ -214,7 +214,11 @@ const io = new IntersectionObserver((entries) => {
     else e.target.pause();
   });
 }, { threshold: 0.4 });
-document.querySelectorAll("video").forEach((v) => io.observe(v));
+document.querySelectorAll("video").forEach((v) => {
+  v.controls = true;
+  v.addEventListener("play", () => hideTap(v));
+  io.observe(v);
+});
 
 /* ------------------------------------------------------------ living tiles (tile_pixel.gd) */
 // Every tile, card and button gets the effect layers; the cursor lights the
@@ -447,12 +451,22 @@ wireTiles();
 
 /* ------------------------------------------------------------ trailer sound toggle */
 const trailer = el("trailer"), soundBtn = el("sound");
-if (trailer && soundBtn) soundBtn.addEventListener("click", () => {
-  trailer.muted = !trailer.muted;
-  if (!trailer.muted) { trailer.currentTime = 0; trailer.play().catch(() => {}); }
-  soundBtn.textContent = trailer.muted ? tr("Sound off", "Som desligado") : tr("Sound on", "Som ligado");
-  soundBtn.setAttribute("aria-pressed", String(!trailer.muted));
-});
+if (trailer && soundBtn) {
+  trailer.addEventListener("volumechange", () => {
+    const on = !trailer.muted && trailer.volume > 0;
+    soundBtn.textContent = on ? tr("Sound on", "Som ligado") : tr("Sound off", "Som desligado");
+    soundBtn.setAttribute("aria-pressed", String(on));
+  });
+  soundBtn.addEventListener("click", () => {
+    const enable = trailer.muted || trailer.volume === 0;
+    trailer.muted = !enable;
+    if (enable) {
+      if (trailer.volume === 0) trailer.volume = 0.5;
+      trailer.currentTime = 0;
+      trailer.play().catch(() => {});
+    }
+  });
+}
 
 /* ------------------------------------------------------------ deep links */
 // Arriving on a section link (the Instagram bio's /pt/#access) skips the intro

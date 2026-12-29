@@ -1,20 +1,18 @@
 [
   {
-    "d": "2026-10-30",
-    "en": {
-      "t": "Learning mode is playable",
+    "d": "2026-11-26",
+    "pt": {
+      "t": "Fichas de batalha no site",
       "i": [
-        "Lesson menu, with Ater explaining each level",
-        "Four tracks playable: piece moves, chess basics, tactics with real puzzles, and mana and maneuvers",
-        "Coins to collect and missions in every lesson"
+        "A galeria reúne os 11 Sphirits que já têm habilidades cadastradas. Selecione um deles para ver vida, mana, movimento e habilidades.",
+        "As nove cartas mostram alvo, alcance e área de efeito. O teaser acompanha as duas galerias."
       ]
     },
-    "pt": {
-      "t": "Modo Aprendizagem jogável",
+    "en": {
+      "t": "Battle profiles on the website",
       "i": [
-        "Menu de níveis, com a Ater explicando cada um",
-        "Quatro trilhas jogáveis: movimentos, básico do xadrez, táticas com puzzles reais, e mana e manobras",
-        "Moedas para coletar e missões em todas as aulas"
+        "The gallery features the 11 Sphirits with documented skills. Select one to see its HP, MP, movement and abilities.",
+        "The nine cards show their targets, range and area of effect. Both galleries include the teaser."
       ]
     }
   }

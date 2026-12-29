@@ -702,3 +702,34 @@ html.intro-in [data-enter="up"] { animation-name: enter-from-bottom; animation-d
     25% { color: #ff648c; text-shadow: 0 0 12px rgb(255 48 99 / .55); }
   }
 }
+
+/* Portfolio navigation and readable battle profiles on smaller displays. */
+.portfolio-back { font: 22px var(--pixel); color: var(--texto-claro); padding-block: 8px; }
+.portfolio-back:hover { color: var(--acento); }
+.slot > :only-child { grid-column: 1 / -1; }
+.section { scroll-margin-top: 78px; }
+.page-end { flex-wrap: wrap; }
+.log-more .btn { white-space: normal; height: auto; min-height: 44px; }
+@media (max-width: 1150px) {
+  .nav .portfolio-back { font-size: 18px; }
+  .nav { gap: 10px; }
+  .nav .btn { min-height: 36px; }
+}
+@media (max-width: 1100px) {
+  .hero, .section, .devlog { font-size: 16px; }
+  .mode .tile-name, .log-title, .slot-name, .tile-row .tile-name { font-size: 20px; }
+  .trailer-cap .btn { min-height: 40px; }
+  .hero-menu .tile-row { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .hero-menu .tile-row .tile { padding: 10px; }
+}
+@media (max-width: 510px) {
+  .portfolio-back span:last-child { display: none; }
+  .portfolio-back { min-width: 28px; text-align: center; }
+  .portfolio-back span:first-child { font-size: 24px; }
+  .nav { gap: 6px; padding-inline: 10px; }
+  .nav .btn-cta { padding-inline: 8px; }
+  .hero-menu .tile-row .tile { padding: 7px; }
+  .hero-menu .tile-name { font-size: 17px; }
+  .slot { gap: 6px; }
+  .army-copy, .slot > span { min-width: 0; overflow-wrap: anywhere; }
+}
