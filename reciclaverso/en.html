@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="reciclaverso" style="--fundo:#07211f;--acento:#44e5a2;--acento-claro:#cefa64">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reciclaverso · Clistenys Eduardo</title>
 <meta name="description" content="Sort and toss the waste before time runs out.">
-<meta name="theme-color" content="#120e1a">
+<meta name="theme-color" content="#07211f">
 <link rel="canonical" href="https://clistenys.github.io/reciclaverso/en.html">
 <link rel="alternate" hreflang="pt-BR" href="https://clistenys.github.io/reciclaverso/">
 <link rel="alternate" hreflang="en" href="https://clistenys.github.io/reciclaverso/en.html">
@@ -21,15 +21,15 @@
 <link rel="preload" href="../sphirit/assets/fonts/Tiny5-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="../sphirit/assets/fonts/space.css">
 <link rel="stylesheet" href="../sphirit/style.css">
-<link rel="stylesheet" href="../portfolio.css">
-<script defer src="../portfolio.js"></script>
+<link rel="stylesheet" href="../portfolio.css?v=c4b8a91e42">
+<script defer src="../portfolio.js?v=c538663217"></script>
 </head>
 <body id="top">
 <div class="dots" aria-hidden="true"></div>
 <a class="skip" href="#projeto">Skip to content</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="signature" href="../en.html"><img src="../assets/controle.svg" alt="" width="40" height="28">Clistenys<span aria-hidden="true">_</span></a>
+    <a class="signature" href="../en.html">Clistenys<span aria-hidden="true">_</span></a>
     <nav id="nav" aria-label="Main menu">
       <a href="../en.html#projetos">Projects</a>
       <a href="../en.html#sobre">About</a>
@@ -61,17 +61,269 @@
           </div>
           <p class="lede">On Meta Quest, grab each item and throw it into the right bin. This Unity game launched in early access on SideQuest.</p>
           <div class="actions">
-            <a class="btn btn-cta" href="#detalhes">View details <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+            <a class="btn btn-cta" href="#lixeiras">Bins <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a><a class="btn btn-cta" href="#residuos">Waste items <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+
 
           </div>
         </div>
       </div>
     </section>
+    <section class="wrap block collection" id="lixeiras">
+      <header class="head">
+        <h2 class="title" id="t-lixeiras">Bins <span class="count">5</span></h2>
+        <span class="bar"></span>
+        <p class="lede">Choose a color to see which items from the conveyor belt score points there.</p>
+      </header>
+      <div class="choices" hidden role="tablist" aria-labelledby="t-lixeiras" style="--cols:5">
+        <button type="button" role="tab" id="tab-lixeiras-0" aria-controls="lixeiras-0" style="--accent:#65baff">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 0%"></span><span class="choice-name">Paper</span>
+        </button>
+        <button type="button" role="tab" id="tab-lixeiras-1" aria-controls="lixeiras-1" style="--accent:#ff757b">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 0%"></span><span class="choice-name">Plastic</span>
+        </button>
+        <button type="button" role="tab" id="tab-lixeiras-2" aria-controls="lixeiras-2" style="--accent:#ffda51">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 0%"></span><span class="choice-name">Metal</span>
+        </button>
+        <button type="button" role="tab" id="tab-lixeiras-3" aria-controls="lixeiras-3" style="--accent:#69e692">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 0%"></span><span class="choice-name">Glass</span>
+        </button>
+        <button type="button" role="tab" id="tab-lixeiras-4" aria-controls="lixeiras-4" style="--accent:#efaf82">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 0%"></span><span class="choice-name">Organics</span>
+        </button>
+      </div>
+      <div class="entries"><article class="entry" id="lixeiras-0" style="--accent:#65baff">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">01 / 05 · Blue bin</p>
+          <h3>Paper</h3>
+          <p>From folded newsprint to a cardboard box, the shape changes but the material stays the same.</p>
+          <div class="matches"><a href="#residuos" data-choice="0"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 33.333333333333336%"></span>Newspaper</a><a href="#residuos" data-choice="1"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 33.333333333333336%"></span>Notebook</a><a href="#residuos" data-choice="2"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 33.333333333333336%"></span>Cardboard box</a></div>
+        </div>
+      </article>
+      <article class="entry" id="lixeiras-1" style="--accent:#ff757b">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">02 / 05 · Red bin</p>
+          <h3>Plastic</h3>
+          <p>The flexible bag, cup and PET bottle have different silhouettes. All three score in the red bin.</p>
+          <div class="matches"><a href="#residuos" data-choice="3"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 33.333333333333336%"></span>Bag</a><a href="#residuos" data-choice="4"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 33.333333333333336%"></span>Plastic cup</a><a href="#residuos" data-choice="5"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 66.66666666666667%"></span>PET bottle</a></div>
+        </div>
+      </article>
+      <article class="entry" id="lixeiras-2" style="--accent:#ffda51">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">03 / 05 · Yellow bin</p>
+          <h3>Metal</h3>
+          <p>Look for a tool among the cans and packages. The wrench counts as metal too.</p>
+          <div class="matches"><a href="#residuos" data-choice="6"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 66.66666666666667%"></span>Soda can</a><a href="#residuos" data-choice="7"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 66.66666666666667%"></span>Wrench</a><a href="#residuos" data-choice="8"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 66.66666666666667%"></span>Food can</a></div>
+        </div>
+      </article>
+      <article class="entry" id="lixeiras-3" style="--accent:#69e692">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">04 / 05 · Green bin</p>
+          <h3>Glass</h3>
+          <p>Two glass objects appear on the belt. Compare the long-necked bottle with the plastic one before you throw.</p>
+          <div class="matches"><a href="#residuos" data-choice="9"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 66.66666666666667%"></span>Glass bottle</a><a href="#residuos" data-choice="10"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 100%"></span>Glass jar</a></div>
+        </div>
+      </article>
+      <article class="entry" id="lixeiras-4" style="--accent:#efaf82">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">05 / 05 · Brown bin</p>
+          <h3>Organics</h3>
+          <p>Food scraps go in the brown bin. A food can belongs elsewhere because the item in play is the packaging.</p>
+          <div class="matches"><a href="#residuos" data-choice="11"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 100%"></span>Apple</a><a href="#residuos" data-choice="12"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 100%"></span>Banana</a><a href="#residuos" data-choice="13"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 100%"></span>Fish</a></div>
+        </div>
+      </article></div>
+
+    </section>
+    <section class="wrap block collection" id="residuos">
+      <header class="head">
+        <h2 class="title" id="t-residuos">Waste items <span class="count">14</span></h2>
+        <span class="bar"></span>
+        <p class="lede">Pick an object to find its matching bin in the game.</p>
+      </header>
+      <div class="choices" hidden role="tablist" aria-labelledby="t-residuos" style="--cols:7">
+        <button type="button" role="tab" id="tab-residuos-0" aria-controls="residuos-0" style="--accent:#65baff">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 33.333333333333336%"></span><span class="choice-name">Newspaper</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-1" aria-controls="residuos-1" style="--accent:#65baff">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 33.333333333333336%"></span><span class="choice-name">Notebook</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-2" aria-controls="residuos-2" style="--accent:#65baff">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 33.333333333333336%"></span><span class="choice-name">Cardboard box</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-3" aria-controls="residuos-3" style="--accent:#ff757b">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 33.333333333333336%"></span><span class="choice-name">Bag</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-4" aria-controls="residuos-4" style="--accent:#ff757b">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 33.333333333333336%"></span><span class="choice-name">Plastic cup</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-5" aria-controls="residuos-5" style="--accent:#ff757b">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 66.66666666666667%"></span><span class="choice-name">PET bottle</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-6" aria-controls="residuos-6" style="--accent:#ffda51">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 66.66666666666667%"></span><span class="choice-name">Soda can</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-7" aria-controls="residuos-7" style="--accent:#ffda51">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 66.66666666666667%"></span><span class="choice-name">Wrench</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-8" aria-controls="residuos-8" style="--accent:#ffda51">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 66.66666666666667%"></span><span class="choice-name">Food can</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-9" aria-controls="residuos-9" style="--accent:#69e692">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 66.66666666666667%"></span><span class="choice-name">Glass bottle</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-10" aria-controls="residuos-10" style="--accent:#69e692">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 100%"></span><span class="choice-name">Glass jar</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-11" aria-controls="residuos-11" style="--accent:#efaf82">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 100%"></span><span class="choice-name">Apple</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-12" aria-controls="residuos-12" style="--accent:#efaf82">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 100%"></span><span class="choice-name">Banana</span>
+        </button>
+        <button type="button" role="tab" id="tab-residuos-13" aria-controls="residuos-13" style="--accent:#efaf82">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 100%"></span><span class="choice-name">Fish</span>
+        </button>
+      </div>
+      <div class="entries"><article class="entry" id="residuos-0" style="--accent:#65baff">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 33.333333333333336%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">01 / 14 · Blue bin · Paper</p>
+          <h3>Newspaper</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="0">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-1" style="--accent:#65baff">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 33.333333333333336%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">02 / 14 · Blue bin · Paper</p>
+          <h3>Notebook</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="0">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-2" style="--accent:#65baff">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 33.333333333333336%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">03 / 14 · Blue bin · Paper</p>
+          <h3>Cardboard box</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="0">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-3" style="--accent:#ff757b">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 33.333333333333336%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">04 / 14 · Red bin · Plastic</p>
+          <h3>Bag</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="1">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-4" style="--accent:#ff757b">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 33.333333333333336%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">05 / 14 · Red bin · Plastic</p>
+          <h3>Plastic cup</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="1">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-5" style="--accent:#ff757b">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 66.66666666666667%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">06 / 14 · Red bin · Plastic</p>
+          <h3>PET bottle</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="1">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-6" style="--accent:#ffda51">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 66.66666666666667%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">07 / 14 · Yellow bin · Metal</p>
+          <h3>Soda can</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="2">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-7" style="--accent:#ffda51">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 66.66666666666667%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">08 / 14 · Yellow bin · Metal</p>
+          <h3>Wrench</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="2">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-8" style="--accent:#ffda51">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 66.66666666666667%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">09 / 14 · Yellow bin · Metal</p>
+          <h3>Food can</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="2">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-9" style="--accent:#69e692">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 66.66666666666667%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">10 / 14 · Green bin · Glass</p>
+          <h3>Glass bottle</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="3">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-10" style="--accent:#69e692">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:0% 100%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">11 / 14 · Green bin · Glass</p>
+          <h3>Glass jar</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="3">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-11" style="--accent:#efaf82">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:25% 100%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">12 / 14 · Brown bin · Organics</p>
+          <h3>Apple</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="4">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-12" style="--accent:#efaf82">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:50% 100%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">13 / 14 · Brown bin · Organics</p>
+          <h3>Banana</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="4">See other items in this bin ↑</a>
+        </div>
+      </article>
+      <article class="entry" id="residuos-13" style="--accent:#efaf82">
+        <div class="stage"><div class="pair"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:75% 100%"></span><span aria-hidden="true">→</span><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 0%"></span></div></div>
+        <div class="entry-info">
+          <p class="meta">14 / 14 · Brown bin · Organics</p>
+          <h3>Fish</h3>
+
+          <a class="back-bin" href="#lixeiras" data-choice="4">See other items in this bin ↑</a>
+        </div>
+      </article></div>
+      <aside class="eco"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-waste.webp');background-size:500% 400%;background-position:100% 100%"></span>
+        <div><h3>Eco Box</h3><p>A correct throw earns 100 points and a miss costs 50. The Eco Box doubles points on correct throws for 15 seconds. Another box refreshes the bonus timer.</p></div>
+      </aside>
+    </section>
+
     <section class="wrap block" id="detalhes">
       <header class="head"><h2 class="title">Inside the project</h2><span class="bar"></span></header>
       <div class="topics">
         <article class="tile"><svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM5 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM8 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM8 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1z"/></svg><h3>Throwing</h3><p class="tile-sub">OpenXR and the XR Interaction Toolkit track the controllers as the player grabs and releases each object.</p></article>
-        <article class="tile"><svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM1 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1z"/></svg><h3>Scoring</h3><p class="tile-sub">After each throw, the game checks the waste category and shows the result as the clock counts down.</p></article>
+        <article class="tile"><svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM8 3h1v1h-1zM1 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1zM1 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1z"/></svg><h3>Against the clock</h3><p class="tile-sub">Each round lasts two and a half minutes. The conveyor belt speeds up twice, 49 and 98 seconds into the game.</p></article>
         <article class="tile"><svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM4 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM5 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM0 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM8 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM1 7h1v1h-1zM4 7h1v1h-1zM7 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1z"/></svg><h3>At events</h3><p class="tile-sub">Results can be saved on the headset and synchronized later with the event leaderboard.</p></article>
       </div>
     </section>
@@ -86,20 +338,20 @@
         <p class="tile-sub">Race a kart on a track inspired by São Luís.</p>
       </div>
     </a>
-        <a class="tile project" href="../bkverso/en.html" data-platform="VR" data-slug="bkverso">
-      <div class="cover"><img loading="lazy" src="../assets/bkverso.webp" alt=""></div>
+        <a class="tile project" href="../checklist-veicular-vr/en.html" data-platform="VR" data-slug="checklist-veicular-vr">
+      <div class="cover"><img loading="lazy" src="../assets/checklist-veicular-vr-1.webp" alt=""></div>
       <div class="card-body">
-        <p class="meta">VR <span>·</span> Virtual restaurant</p>
-        <h3>BKVerso <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
-        <p class="tile-sub">Order in VR and get your food delivered at home.</p>
+        <p class="meta">VR <span>·</span> Vehicle inspection</p>
+        <h3>Checklist Veicular VR <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
+        <p class="tile-sub">Clear the car or request maintenance? You decide after the inspection.</p>
       </div>
     </a>
-        <a class="tile project" href="../tecaverso-labs/en.html" data-platform="VR" data-slug="tecaverso-labs">
-      <div class="cover"><img loading="lazy" src="../assets/tecaverso-labs.webp" alt=""></div>
+        <a class="tile project" href="../sesi-mentis-semear/en.html" data-platform="VR" data-slug="sesi-mentis-semear">
+      <div class="cover"><img loading="lazy" src="../assets/sesi-mentis-semear.webp" alt=""></div>
       <div class="card-body">
-        <p class="meta">VR <span>·</span> Virtual labs</p>
-        <h3>Tecaverso Labs <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
-        <p class="tile-sub">Experiment with physics and math in a virtual classroom.</p>
+        <p class="meta">VR <span>·</span> Neuroregulation in VR</p>
+        <h3>SESI Mentis Semear <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
+        <p class="tile-sub">A guided break set to the sound of water and a narrator’s voice.</p>
       </div>
     </a></div>
       <a class="return" href="../en.html#projetos"><svg class="glyph" viewBox="0 0 3 5" aria-hidden="true"><path fill="currentColor" d="M2 0h1v1h-1zM1 1h1v1h-1zM0 2h1v1h-1zM1 3h1v1h-1zM2 4h1v1h-1z"/></svg> All projects</a>

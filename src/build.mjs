@@ -1,7 +1,18 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { projects } from './projects.mjs';
+import { themes } from './themes.mjs';
+import { collections } from './collections.mjs';
+import { gallery } from './gallery.mjs';
 
 const root = new URL('../', import.meta.url);
+function versioned(file) {
+  const content = readFileSync(new URL(file, root),'utf8').replaceAll('\r','');
+  return file + '?v=' + createHash('sha256').update(content).digest('hex').slice(0,10);
+}
+const css = versioned('portfolio.css');
+const js = versioned('portfolio.js');
+const labScript = versioned('labs.js');
 const site = 'https://clistenys.github.io/';
 const email = 'eduardoclistenys@gmail.com';
 const icons = JSON.parse(readFileSync(new URL('sphirit/assets/icons.json', root)));
@@ -48,6 +59,8 @@ for (const en of [false, true]) {
   const contact = t('Contato', 'Contact');
 
   function page(body, project) {
+    const theme = project?.slug || 'home';
+    const [bg, primary, highlight] = themes[theme];
     const base = project ? '../' : './';
     const dir = project ? project.slug + '/' : '';
     const url = site + dir;
@@ -56,13 +69,13 @@ for (const en of [false, true]) {
     const preview = site + (project ? imagePath(project) : 'assets/estudio.webp');
     const jump = project ? '../' + home : '';
     const html = `<!doctype html>
-<html lang="${t('pt-BR','en')}">
+<html lang="${t('pt-BR','en')}" data-theme="${theme}" style="--fundo:${bg};--acento:${primary};--acento-claro:${highlight}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)}</title>
 <meta name="description" content="${description}">
-<meta name="theme-color" content="#120e1a">
+<meta name="theme-color" content="${bg}">
 <link rel="canonical" href="${url + home}">
 <link rel="alternate" hreflang="pt-BR" href="${url}">
 <link rel="alternate" hreflang="en" href="${url}en.html">
@@ -78,15 +91,15 @@ for (const en of [false, true]) {
 <link rel="preload" href="${base}sphirit/assets/fonts/Tiny5-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="${base}sphirit/assets/fonts/space.css">
 <link rel="stylesheet" href="${base}sphirit/style.css">
-<link rel="stylesheet" href="${base}portfolio.css">
-<script defer src="${base}portfolio.js"></script>
+<link rel="stylesheet" href="${base}${css}">
+<script defer src="${base}${js}"></script>${project?.secondVideo ? `\n<script defer src="../${labScript}"></script>` : ''}
 </head>
 <body id="top">
 <div class="dots" aria-hidden="true"></div>
 <a class="skip" href="${project ? '#projeto' : '#projetos'}">${t('Pular para o conteúdo','Skip to content')}</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="signature" href="${project ? base+home : '#top'}"><img src="${base}assets/controle.svg" alt="" width="40" height="28">Clistenys<span aria-hidden="true">_</span></a>
+    <a class="signature" href="${project ? base+home : '#top'}">Clistenys<span aria-hidden="true">_</span></a>
     <nav id="nav" aria-label="${t('Menu principal','Main menu')}">
       <a href="${jump}#projetos">${listing}</a>
       <a href="${jump}#sobre">${t('Sobre','About')}</a>
@@ -183,13 +196,26 @@ for (const en of [false, true]) {
         <figcaption class="trailer-cap">${caption}<a href="${ext}">${drive ? 'Google Drive':'YouTube'} ${icon('externo')}</a></figcaption>
       </figure>`;
     };
-    if (video) return play(video,p.secondVideo ? t('Experimentos de física','Physics experiments') : label,imagePath(p));
-    const caption = p.art ? t('Ilustração conceitual · não é uma captura do jogo', 'Concept illustration · not a gameplay screenshot') : screenshot;
+    if (video) return play(video,p.secondVideo ? t('Experimentos de física','Physics experiments') : label,p.poster || imagePath(p));
+    const caption = p.art ? t('Ilustração conceitual · não é uma captura do jogo', 'Concept illustration · not a gameplay screenshot') : p.captions ? local(p.captions[0]) : screenshot;
     return `<figure class="screen">
       <div class="sel"><div class="cover"><img src="../${imagePath(p)}" alt="${p.title}"></div></div>
       <figcaption>${caption}</figcaption>
-      ${p.shots ? `<div class="shots">${p.shots.map((s,i)=>`<a href="../${imagePath(p,s)}" aria-current="${i===0}" aria-label="${screenshot} ${i+1}"><img src="../${imagePath(p,s)}" alt=""></a>`).join('')}</div>` : ''}
+      ${p.shots ? `<div class="shots">${p.shots.map((s,i)=>`<a href="../${imagePath(p,s)}" aria-current="${i===0}" aria-label="${p.captions ? local(p.captions[i]) : screenshot+' '+(i+1)}"><img src="../${imagePath(p,s)}" alt=""></a>`).join('')}</div>` : ''}
     </figure>`;
+  }
+
+  function photoAlbum(p) {
+    const initial = local(p.captions[0]);
+    return `<section class="wrap block album" id="galeria">
+      <header class="head"><h2 class="title">${t('Galeria', 'Gallery')} <span class="count">${p.shots.length}</span></h2><span class="bar"></span></header>
+      <figure class="screen">
+        <div class="sel"><a class="cover full-shot" href="../${imagePath(p)}" title="${t('Abrir em tamanho original','Open full size')}">
+          <img loading="lazy" src="../${imagePath(p)}" alt="${initial}">${icon('externo')}</a></div>
+        <div class="shots">${p.shots.map((s,i)=>`<a href="../${imagePath(p,s)}" aria-current="${i===0}" aria-label="${local(p.captions[i])}"><img loading="lazy" src="../${imagePath(p,s)}" alt=""></a>`).join('')}</div>
+        <figcaption aria-live="polite">1 / ${p.shots.length} · ${initial}</figcaption>
+      </figure>
+    </section>`;
   }
 
   for (const p of projects) {
@@ -198,6 +224,7 @@ for (const en of [false, true]) {
     const last = words.pop();
     const accent = words.length ? words.join(' ') + ' ' : last.slice(0,Math.ceil(last.length/2));
     const details = t('Por dentro do projeto','Inside the project');
+    const groups = collections(p.slug, t);
     const related = projects.filter(q=>q.platform===p.platform && q!==p).slice(0,3);
     page(`
     <section class="wrap detail" id="projeto" data-slug="${p.slug}">
@@ -216,12 +243,15 @@ for (const en of [false, true]) {
           </div>
           <p class="lede">${local(p.intro)}</p>
           <div class="actions">
-            ${p.topics ? `<a class="btn btn-cta" href="#detalhes">${t('Ver detalhes','View details')} ${icon('down')}</a>` : ''}
+            ${groups.map(group=>`<a class="btn btn-cta" href="#${group.id}">${groups.length > 1 ? group.title : t('Explorar','Explore')} ${icon('down')}</a>`).join('')}
+            ${p.shots && p.video ? `<a class="btn btn-ghost" href="#galeria">${t('Galeria','Gallery')} ${icon('down')}</a>` : ''}
             ${p.link ? `<a class="btn btn-ghost" href="${p.link[2]}">${local(p.link)} ${icon('externo')}</a>` : ''}
           </div>
         </div>
       </div>
     </section>
+    ${groups.map(group=>gallery(group,t)).join('\n    ')}
+    ${p.shots && p.video ? photoAlbum(p) : ''}
     ${p.topics ? `<section class="wrap block" id="detalhes">
       <header class="head"><h2 class="title">${details}</h2><span class="bar"></span></header>
       <div class="topics">${p.topics.map(([pic,pt,eng,body,english])=>`

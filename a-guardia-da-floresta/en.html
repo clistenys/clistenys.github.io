@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="a-guardia-da-floresta" style="--fundo:#102018;--acento:#aedb56;--acento-claro:#fed171">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Guardiã da Floresta · Clistenys Eduardo</title>
 <meta name="description" content="Guide Caipora through the forest to free wild animals.">
-<meta name="theme-color" content="#120e1a">
+<meta name="theme-color" content="#102018">
 <link rel="canonical" href="https://clistenys.github.io/a-guardia-da-floresta/en.html">
 <link rel="alternate" hreflang="pt-BR" href="https://clistenys.github.io/a-guardia-da-floresta/">
 <link rel="alternate" hreflang="en" href="https://clistenys.github.io/a-guardia-da-floresta/en.html">
@@ -21,15 +21,15 @@
 <link rel="preload" href="../sphirit/assets/fonts/Tiny5-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="../sphirit/assets/fonts/space.css">
 <link rel="stylesheet" href="../sphirit/style.css">
-<link rel="stylesheet" href="../portfolio.css">
-<script defer src="../portfolio.js"></script>
+<link rel="stylesheet" href="../portfolio.css?v=c4b8a91e42">
+<script defer src="../portfolio.js?v=c538663217"></script>
 </head>
 <body id="top">
 <div class="dots" aria-hidden="true"></div>
 <a class="skip" href="#projeto">Skip to content</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="signature" href="../en.html"><img src="../assets/controle.svg" alt="" width="40" height="28">Clistenys<span aria-hidden="true">_</span></a>
+    <a class="signature" href="../en.html">Clistenys<span aria-hidden="true">_</span></a>
     <nav id="nav" aria-label="Main menu">
       <a href="../en.html#projetos">Projects</a>
       <a href="../en.html#sobre">About</a>
@@ -61,12 +61,60 @@
           </div>
           <p class="lede">In this Game Jam Plus prototype, Caipora protects the animals of the forest. Race the clock to find cages and scare off hunters.</p>
           <div class="actions">
-            <a class="btn btn-cta" href="#detalhes">View details <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+            <a class="btn btn-cta" href="#explorar">Explore <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+
             <a class="btn btn-ghost" href="https://kdclistenys.itch.io/the-guardian-of-the-forest">View on itch.io <svg class="glyph" viewBox="0 0 8 8" aria-hidden="true"><path fill="currentColor" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM3 4h1v1h-1zM7 4h1v1h-1zM0 5h1v1h-1zM7 5h1v1h-1zM0 6h1v1h-1zM7 6h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1z"/></svg></a>
           </div>
         </div>
       </div>
     </section>
+    <section class="wrap block collection" id="explorar">
+      <header class="head">
+        <h2 class="title" id="t-explorar">Animals to rescue <span class="count">3</span></h2>
+        <span class="bar"></span>
+
+      </header>
+      <div class="choices" hidden role="tablist" aria-labelledby="t-explorar" style="--cols:3">
+        <button type="button" role="tab" id="tab-explorar-0" aria-controls="explorar-0">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 0%"></span><span class="choice-name">Anteater</span>
+        </button>
+        <button type="button" role="tab" id="tab-explorar-1" aria-controls="explorar-1">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 50%"></span><span class="choice-name">Puma</span>
+        </button>
+        <button type="button" role="tab" id="tab-explorar-2" aria-controls="explorar-2">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 100%"></span><span class="choice-name">Blue macaw</span>
+        </button>
+      </div>
+      <div class="entries"><article class="entry" id="explorar-0">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">01 / 03 · Animals to rescue</p>
+          <h3>Anteater</h3>
+          <p>Look for the long snout and bushy tail of the giant anteater. Find the cage among the trees and move Caipora close enough to free it.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="explorar-1">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 50%"></span></div>
+        <div class="entry-info">
+          <p class="meta">02 / 03 · Animals to rescue</p>
+          <h3>Puma</h3>
+          <p>The puma is one of the hunters’ captives. The roar you hear is Caipora’s own trick for clearing a path to the cage.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="explorar-2">
+        <div class="stage"><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-field.webp');background-size:500% 300%;background-position:50% 100%"></span></div>
+        <div class="entry-info">
+          <p class="meta">03 / 03 · Animals to rescue</p>
+          <h3>Blue macaw</h3>
+          <p>Blue feathers stand out against the green forest. When you open the macaw’s cage, check the rescue count and the time left to search.</p>
+
+        </div>
+      </article></div>
+
+    </section>
+
     <section class="wrap block" id="detalhes">
       <header class="head"><h2 class="title">Inside the project</h2><span class="bar"></span></header>
       <div class="topics">
@@ -95,7 +143,7 @@
       </div>
     </a>
         <a class="tile project" href="../ayara/en.html" data-platform="PC" data-slug="ayara">
-      <div class="cover"><img loading="lazy" src="../assets/ayara-1.webp" alt=""></div>
+      <div class="cover"><img loading="lazy" src="../assets/ayara-3.webp" alt=""></div>
       <div class="card-body">
         <p class="meta">PC <span>·</span> 3D exploration</p>
         <h3>Ayara <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>

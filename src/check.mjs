@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { strict as assert } from 'node:assert';
 import { fileURLToPath } from 'node:url';
 import { projects } from './projects.mjs';
+import { themes } from './themes.mjs';
 
 const root = new URL('../', import.meta.url);
 const get = name => readFileSync(new URL(name, root), 'utf8');
@@ -11,10 +12,22 @@ const files = readdirSync(fileURLToPath(root), {recursive:true})
 const pages = new Map(files.map(path=>[path,get(path)]));
 const origin = 'https://clistenys.github.io/';
 let links = 0;
+let tabs = 0;
 
 for (const [path, html] of pages) {
   assert(!/lorem\s+ipsum/i.test(html), path);
   assert(/<html [^>]*lang="(en|pt-BR)"/.test(html), path);
+  if (html.includes('data-theme=')) {
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+    assert.equal(new Set(ids).size,ids.length,path+' duplicate IDs');
+    for (const [,id] of html.matchAll(/role="tab" [^>]*aria-controls="([^"]+)"/g)) {
+      assert(ids.includes(id),path+' missing panel '+id);
+      tabs++;
+    }
+    for (const [,file] of html.matchAll(/background-image:url\('([^']+)'\)/g)) {
+      assert(existsSync(new URL(file,new URL(path,root))),path+' missing icon '+file);
+    }
+  }
   for (const [,url] of html.matchAll(/\b(?:href|src|poster)="([^"]+)"/g)) {
     const target = new URL(url, origin + path);
     if (!target.href.startsWith(origin)) continue;
@@ -37,6 +50,12 @@ for (const [file, suffix] of [['index.html',''], ['en.html','en.html']]) {
     assert(page?.includes(`rel="canonical" href="${origin+route}"`),route);
     assert(page.includes(`<title>${title}`),route);
     assert.equal(page.match(/<h1\b/g)?.length,1,route);
+    if (slug === 'sphirit') continue;
+    assert(page.includes('data-theme="'+slug+'"') && themes[slug]?.length === 3,route);
+    const counts = {'tecaverso-labs':12,reciclaverso:19,ayara:11,'checklist-veicular-vr':6};
+    assert.equal(page.match(/role="tab"/g)?.length, counts[slug] || 3,route);
+    if (slug==='tecaverso-labs') assert.equal(page.match(/type="range"/g)?.length,12);
+    if (slug==='checklist-veicular-vr') assert.equal(page.match(/aria-current=/g)?.length,10);
   }
 }
-console.log(`${pages.size} HTML files, ${projects.length} bilingual projects, ${links} local references OK.`);
+console.log(`${pages.size} HTML files, ${projects.length} bilingual projects, ${tabs} tabs, ${links} local references OK.`);

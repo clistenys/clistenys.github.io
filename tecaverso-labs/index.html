@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="tecaverso-labs" style="--fundo:#0b162d;--acento:#44d8ff;--acento-claro:#a8baff">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tecaverso Labs · Clistenys Eduardo</title>
 <meta name="description" content="Experimente física e matemática em uma sala virtual.">
-<meta name="theme-color" content="#120e1a">
+<meta name="theme-color" content="#0b162d">
 <link rel="canonical" href="https://clistenys.github.io/tecaverso-labs/">
 <link rel="alternate" hreflang="pt-BR" href="https://clistenys.github.io/tecaverso-labs/">
 <link rel="alternate" hreflang="en" href="https://clistenys.github.io/tecaverso-labs/en.html">
@@ -21,15 +21,16 @@
 <link rel="preload" href="../sphirit/assets/fonts/Tiny5-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="../sphirit/assets/fonts/space.css">
 <link rel="stylesheet" href="../sphirit/style.css">
-<link rel="stylesheet" href="../portfolio.css">
-<script defer src="../portfolio.js"></script>
+<link rel="stylesheet" href="../portfolio.css?v=c4b8a91e42">
+<script defer src="../portfolio.js?v=c538663217"></script>
+<script defer src="../labs.js?v=173613be1c"></script>
 </head>
 <body id="top">
 <div class="dots" aria-hidden="true"></div>
 <a class="skip" href="#projeto">Pular para o conteúdo</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="signature" href="../"><img src="../assets/controle.svg" alt="" width="40" height="28">Clistenys<span aria-hidden="true">_</span></a>
+    <a class="signature" href="../">Clistenys<span aria-hidden="true">_</span></a>
     <nav id="nav" aria-label="Menu principal">
       <a href="../#projetos">Projetos</a>
       <a href="../#sobre">Sobre</a>
@@ -61,12 +62,238 @@
           </div>
           <p class="lede">Implementei o experimento de lançamento oblíquo e a sincronização das sessões em rede local. O professor conduz o experimento e a turma acompanha o que muda.</p>
           <div class="actions">
-            <a class="btn btn-cta" href="#detalhes">Ver detalhes <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+            <a class="btn btn-cta" href="#fisica">Física <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a><a class="btn btn-cta" href="#matematica">Matemática <svg class="glyph" viewBox="0 0 9 9" aria-hidden="true"><path fill="currentColor" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM1 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM4 8h1v1h-1z"/></svg></a>
+
 
           </div>
         </div>
       </div>
     </section>
+    <section class="wrap block collection" id="fisica">
+      <header class="head">
+        <h2 class="title" id="t-fisica">Física <span class="count">6</span></h2>
+        <span class="bar"></span>
+        <p class="lede">Escolha um laboratório e mova o controle para testar uma ilustração do experimento.</p>
+      </header>
+      <div class="choices" hidden role="tablist" aria-labelledby="t-fisica" style="--cols:6">
+        <button type="button" role="tab" id="tab-fisica-0" aria-controls="fisica-0">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 0%"></span><span class="choice-name">Lançamento oblíquo</span>
+        </button>
+        <button type="button" role="tab" id="tab-fisica-1" aria-controls="fisica-1">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 0%"></span><span class="choice-name">Plano inclinado</span>
+        </button>
+        <button type="button" role="tab" id="tab-fisica-2" aria-controls="fisica-2">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 0%"></span><span class="choice-name">Gravitação</span>
+        </button>
+        <button type="button" role="tab" id="tab-fisica-3" aria-controls="fisica-3">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 0%"></span><span class="choice-name">Circuitos resistivos</span>
+        </button>
+        <button type="button" role="tab" id="tab-fisica-4" aria-controls="fisica-4">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 50%"></span><span class="choice-name">Termodinâmica</span>
+        </button>
+        <button type="button" role="tab" id="tab-fisica-5" aria-controls="fisica-5">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 50%"></span><span class="choice-name">Ondas</span>
+        </button>
+      </div>
+      <div class="entries"><article class="entry" id="fisica-0">
+        <div class="stage"><div class="experiment" data-lab="0" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-0">Ângulo <span></span></label>
+        <input type="range" id="range-0" min="5" max="85" value="35">
+        <output for="range-0"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">01 / 06 · Física</p>
+          <h3>Lançamento oblíquo</h3>
+          <p>Compare trajetórias com a mesma velocidade inicial. Sem resistência do ar, dois ângulos como 30° e 60° dão o mesmo alcance quando o projétil volta à altura de partida.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="fisica-1">
+        <div class="stage"><div class="experiment" data-lab="1" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-1">Inclinação <span></span></label>
+        <input type="range" id="range-1" min="0" max="55" value="25">
+        <output for="range-1"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">02 / 06 · Física</p>
+          <h3>Plano inclinado</h3>
+          <p>O peso aponta para baixo e a força normal é perpendicular à rampa. Aumente a inclinação para ver quanto do peso puxa o bloco ao longo do plano, antes de considerar o atrito.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="fisica-2">
+        <div class="stage"><div class="experiment" data-lab="2" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-2">Raio orbital <span></span></label>
+        <input type="range" id="range-2" min="1" max="5" value="3">
+        <output for="range-2"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">03 / 06 · Física</p>
+          <h3>Gravitação</h3>
+          <p>O laboratório usa o Sistema Solar para explorar as órbitas. Neste modelo circular, uma órbita quatro vezes maior em raio leva oito vezes mais tempo para se completar em torno do mesmo astro.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="fisica-3">
+        <div class="stage"><div class="experiment" data-lab="3" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-3">Resistência <span></span></label>
+        <input type="range" id="range-3" min="1" max="24" value="6">
+        <output for="range-3"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 0%"></span></div>
+        <div class="entry-info">
+          <p class="meta">04 / 06 · Física</p>
+          <h3>Circuitos resistivos</h3>
+          <p>No laboratório, interruptores e instrumentos de medição ajudam a investigar a corrente. Aqui a fonte mantém 12 V. Dobre a resistência e confira a leitura da corrente.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="fisica-4">
+        <div class="stage"><div class="experiment" data-lab="4" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-4">Volume <span></span></label>
+        <input type="range" id="range-4" min="1" max="8" value="4">
+        <output for="range-4"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 50%"></span></div>
+        <div class="entry-info">
+          <p class="meta">05 / 06 · Física</p>
+          <h3>Termodinâmica</h3>
+          <p>Pressão, volume e temperatura estão ligados. Comprima o mesmo gás ideal mantendo a temperatura constante. Quando o volume cai à metade, a pressão dobra.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="fisica-5">
+        <div class="stage"><div class="experiment" data-lab="5" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-5">Frequência <span></span></label>
+        <input type="range" id="range-5" min="1" max="8" value="3">
+        <output for="range-5"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 50%"></span></div>
+        <div class="entry-info">
+          <p class="meta">06 / 06 · Física</p>
+          <h3>Ondas</h3>
+          <p>Um pulso isolado, uma onda periódica e uma onda estacionária têm perfis diferentes. Nesta onda periódica, veja o que acontece à distância entre cristas quando a frequência aumenta e a velocidade é constante.</p>
+
+        </div>
+      </article></div>
+
+    </section>
+    <section class="wrap block collection" id="matematica">
+      <header class="head">
+        <h2 class="title" id="t-matematica">Matemática <span class="count">6</span></h2>
+        <span class="bar"></span>
+        <p class="lede">Escolha um laboratório e mova o controle para testar uma ilustração do experimento.</p>
+      </header>
+      <div class="choices" hidden role="tablist" aria-labelledby="t-matematica" style="--cols:6">
+        <button type="button" role="tab" id="tab-matematica-0" aria-controls="matematica-0">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 50%"></span><span class="choice-name">Sólidos geométricos</span>
+        </button>
+        <button type="button" role="tab" id="tab-matematica-1" aria-controls="matematica-1">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 50%"></span><span class="choice-name">Funções e gráficos</span>
+        </button>
+        <button type="button" role="tab" id="tab-matematica-2" aria-controls="matematica-2">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 100%"></span><span class="choice-name">Probabilidade e estatística</span>
+        </button>
+        <button type="button" role="tab" id="tab-matematica-3" aria-controls="matematica-3">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 100%"></span><span class="choice-name">Plano cartesiano</span>
+        </button>
+        <button type="button" role="tab" id="tab-matematica-4" aria-controls="matematica-4">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 100%"></span><span class="choice-name">Geometria plana</span>
+        </button>
+        <button type="button" role="tab" id="tab-matematica-5" aria-controls="matematica-5">
+          <span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 100%"></span><span class="choice-name">Frações e proporções</span>
+        </button>
+      </div>
+      <div class="entries"><article class="entry" id="matematica-0">
+        <div class="stage"><div class="experiment" data-lab="6" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-6">Aresta <span></span></label>
+        <input type="range" id="range-6" min="1" max="6" value="4">
+        <output for="range-6"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 50%"></span></div>
+        <div class="entry-info">
+          <p class="meta">01 / 06 · Matemática</p>
+          <h3>Sólidos geométricos</h3>
+          <p>Observe as faces, arestas e vértices de um sólido em 3D. Um cubo sempre tem seis faces. Ao dobrar a aresta, quantos cubos do tamanho original cabem dentro dele?</p>
+
+        </div>
+      </article>
+      <article class="entry" id="matematica-1">
+        <div class="stage"><div class="experiment" data-lab="7" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-7">Coeficiente a <span></span></label>
+        <input type="range" id="range-7" min="-4" max="4" value="1">
+        <output for="range-7"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 50%"></span></div>
+        <div class="entry-info">
+          <p class="meta">02 / 06 · Matemática</p>
+          <h3>Funções e gráficos</h3>
+          <p>Compare o gráfico de y = ax² para diferentes valores de a. Troque o sinal para inverter a concavidade. Em zero, o gráfico se transforma em uma reta horizontal.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="matematica-2">
+        <div class="stage"><div class="experiment" data-lab="8" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-8">Resultado até <span></span></label>
+        <input type="range" id="range-8" min="1" max="6" value="3">
+        <output for="range-8"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:0% 100%"></span></div>
+        <div class="entry-info">
+          <p class="meta">03 / 06 · Matemática</p>
+          <h3>Probabilidade e estatística</h3>
+          <p>Com um dado equilibrado, qual a chance de tirar até certo número? Selecione o limite e conte os resultados favoráveis entre as seis faces. Compare essa chance com a frequência em uma série de lançamentos.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="matematica-3">
+        <div class="stage"><div class="experiment" data-lab="9" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-9">Coordenada x <span></span></label>
+        <input type="range" id="range-9" min="-6" max="6" value="-3">
+        <output for="range-9"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:33.333333333333336% 100%"></span></div>
+        <div class="entry-info">
+          <p class="meta">04 / 06 · Matemática</p>
+          <h3>Plano cartesiano</h3>
+          <p>Um par ordenado localiza um ponto. Mude a primeira coordenada e mantenha a segunda em 2. Observe onde o ponto cruza o eixo vertical e como ele troca de quadrante.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="matematica-4">
+        <div class="stage"><div class="experiment" data-lab="10" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-10">Altura <span></span></label>
+        <input type="range" id="range-10" min="1" max="6" value="4">
+        <output for="range-10"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:66.66666666666667% 100%"></span></div>
+        <div class="entry-info">
+          <p class="meta">05 / 06 · Matemática</p>
+          <h3>Geometria plana</h3>
+          <p>Dois triângulos com a mesma base podem ocupar áreas diferentes. Mantenha a base em 8 cm e mude a altura. A área é metade da área do retângulo correspondente.</p>
+
+        </div>
+      </article>
+      <article class="entry" id="matematica-5">
+        <div class="stage"><div class="experiment" data-lab="11" hidden>
+        <svg viewBox="0 0 320 154" aria-hidden="true"></svg>
+        <label for="range-11">Fatias <span></span></label>
+        <input type="range" id="range-11" min="0" max="8" value="3">
+        <output for="range-11"></output>
+      </div><span class="sprite" aria-hidden="true" style="background-image:url('../assets/icons-labs.webp');background-size:400% 300%;background-position:100% 100%"></span></div>
+        <div class="entry-info">
+          <p class="meta">06 / 06 · Matemática</p>
+          <h3>Frações e proporções</h3>
+          <p>O círculo foi dividido em oito partes iguais. Pinte quatro fatias para representar a metade e depois compare duas e seis fatias com o círculo inteiro.</p>
+
+        </div>
+      </article></div>
+
+    </section>
+
     <section class="wrap block" id="detalhes">
       <header class="head"><h2 class="title">Por dentro do projeto</h2><span class="bar"></span></header>
       <div class="topics">
@@ -93,20 +320,20 @@
         <p class="tile-sub">Pilote um kart por uma pista inspirada em São Luís.</p>
       </div>
     </a>
-        <a class="tile project" href="../bkverso/" data-platform="VR" data-slug="bkverso">
-      <div class="cover"><img loading="lazy" src="../assets/bkverso.webp" alt=""></div>
+        <a class="tile project" href="../checklist-veicular-vr/" data-platform="VR" data-slug="checklist-veicular-vr">
+      <div class="cover"><img loading="lazy" src="../assets/checklist-veicular-vr-1.webp" alt=""></div>
       <div class="card-body">
-        <p class="meta">VR <span>·</span> Restaurante virtual</p>
-        <h3>BKVerso <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
-        <p class="tile-sub">Faça o pedido em VR e receba o lanche em casa.</p>
+        <p class="meta">VR <span>·</span> Inspeção veicular</p>
+        <h3>Checklist Veicular VR <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
+        <p class="tile-sub">Liberar o carro ou pedir manutenção? Você decide depois da inspeção.</p>
       </div>
     </a>
-        <a class="tile project" href="../reciclaverso/" data-platform="VR" data-slug="reciclaverso">
-      <div class="cover"><img loading="lazy" src="../assets/reciclaverso.webp" alt=""></div>
+        <a class="tile project" href="../sesi-mentis-semear/" data-platform="VR" data-slug="sesi-mentis-semear">
+      <div class="cover"><img loading="lazy" src="../assets/sesi-mentis-semear.webp" alt=""></div>
       <div class="card-body">
-        <p class="meta">VR <span>·</span> Educação ambiental</p>
-        <h3>Reciclaverso <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
-        <p class="tile-sub">Separe e arremesse os resíduos antes que o tempo acabe.</p>
+        <p class="meta">VR <span>·</span> Neuroregulação em VR</p>
+        <h3>SESI Mentis Semear <svg class="glyph" viewBox="0 0 9 7" aria-hidden="true"><path fill="currentColor" d="M5 0h1v1h-1zM6 1h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1zM5 6h1v1h-1z"/></svg></h3>
+        <p class="tile-sub">Uma pausa guiada pelo som da água e pela voz de quem narra.</p>
       </div>
     </a></div>
       <a class="return" href="../#projetos"><svg class="glyph" viewBox="0 0 3 5" aria-hidden="true"><path fill="currentColor" d="M2 0h1v1h-1zM1 1h1v1h-1zM0 2h1v1h-1zM1 3h1v1h-1zM2 4h1v1h-1z"/></svg> Todos os projetos</a>

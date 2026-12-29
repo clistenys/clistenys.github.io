@@ -30,6 +30,53 @@ export const projects = [
     link: ['Cobertura do evento', 'Event coverage', 'https://www.saoluis.ma.gov.br/portal/noticias/0/3/3753/prefeitura-de-sao-luis-destaca-apoio-aos-111-mil-pequenos-negocios-e-avanco-do-empreendedorismo-na-capital/']
   },
   {
+    slug: 'checklist-veicular-vr', title: 'Checklist Veicular VR', platform: 'VR', studio: 'Miniverso', year: 2026,
+    genre: ['Inspeção veicular', 'Vehicle inspection'], video: 'q4PhLxmgCgg',
+    poster: 'assets/checklist-veicular-vr.webp',
+    shots: [1,2,3,4,5,6,7,8,9,10],
+    captions: [
+      ['O Corolla azul-safira na garagem', 'The sapphire blue Corolla in the garage'],
+      ['Vista lateral do carro na área de inspeção', 'Side view of the car in the inspection bay'],
+      ['Menu para praticar os controles ou iniciar a inspeção', 'Menu for practicing the controls or starting the inspection'],
+      ['Prática de pegar e mover uma peça com o controle', 'Practicing picking up and moving an object with the controller'],
+      ['Inspeção da lateral do pneu com rotação da peça', 'Rotating the tire to inspect its sidewall'],
+      ['Comparação das duas luzes de freio', 'Comparing both brake lights'],
+      ['Detalhe da lanterna traseira acesa', 'Close-up of the illuminated rear light'],
+      ['Vista do motorista e indicação de onde pegar o cinto', 'Driver’s view with a cue to grab the seat belt'],
+      ['Indicação de onde soltar a lingueta do cinto', 'A cue to release the latch plate at the buckle'],
+      ['Revisão das respostas e da decisão de pedir manutenção', 'Review of the answers and the decision to request maintenance']
+    ],
+    summary: ['Liberar o carro ou pedir manutenção? Você decide depois da inspeção.', 'Clear the car or request maintenance? You decide after the inspection.'],
+    intro: ['Na garagem virtual, você examina os pneus, compara as luzes de freio e entra na cabine para testar o cinto. O protótipo da Miniverso foi pensado para sessões curtas de Diálogo Diário de Segurança.', 'In the virtual garage you inspect the tires, compare brake lights and enter the cabin to test the seat belt. Miniverso designed the prototype for short workplace safety talks.'],
+    topics: [
+      ['controle', 'Gestos em VR', 'VR gestures', 'Girar uma peça, apontar para uma lanterna e puxar o cinto são três formas de interagir com o mesmo veículo.', 'Turning a part, pointing to a light and pulling a seat belt are three ways of interacting with the same vehicle.'],
+      ['livro', 'Diário de inspeção', 'Inspection log', 'O diário reúne as observações antes da decisão final. A revisão vem depois da escolha e mostra quais indícios passaram despercebidos na simulação.', 'The log gathers observations before the final call. A review follows the decision and shows which clues the player missed in the simulation.'],
+      ['engrenagem', 'Meta Quest 3', 'Meta Quest 3', 'O projeto usa Unity, OpenXR e XR Interaction Toolkit para uma sessão com dois controles no próprio headset, sem depender de internet.', 'The project uses Unity, OpenXR and XR Interaction Toolkit for a two-controller session running directly on the headset without an internet connection.']
+    ]
+  },
+  {
+    slug: 'sesi-mentis-semear', title: 'SESI Mentis Semear', platform: 'VR', studio: 'Miniverso · SESI Maranhão',
+    genre: ['Neuroregulação em VR', 'Neuroregulation in VR'], video: '-dCkCDp4dDQ',
+    summary: ['Uma pausa guiada pelo som da água e pela voz de quem narra.', 'A guided break set to the sound of water and a narrator’s voice.'],
+    intro: ['A Miniverso desenvolveu a experiência para o Hub de Inovação em Saúde do SESI Maranhão. A sessão convida profissionais da indústria a explorar paisagens naturais em realidade virtual durante as oficinas Raízes do Cuidado.', 'Miniverso built this experience for the SESI Maranhão Health Innovation Hub. The session invites industrial workers to explore natural landscapes in VR as part of the Raízes do Cuidado workshops.'],
+    topics: [
+      ['monitor', 'Sala de entrada', 'Welcome room', 'Um piso circular e uma árvore em forma de cérebro identificam o espaço de abertura do Mentis Semear.', 'A circular floor and a tree shaped like a brain mark the opening space of Mentis Semear.'],
+      ['audio', 'Sessão guiada', 'Guided session', 'O roteiro reúne momentos de respiração, foco e relaxamento ao longo da visita aos ambientes virtuais.', 'The narration brings together breathing, focus and relaxation exercises as participants explore the virtual environments.'],
+      ['pessoas', 'Raízes do Cuidado', 'Raízes do Cuidado', 'A sessão individual no headset complementa as atividades das oficinas sobre saúde mental no trabalho.', 'The individual headset session complements workshop activities about mental health at work.']
+    ]
+  },
+  {
+    slug: 'itaquiz', title: 'Itaquiz', platform: 'VR', studio: 'Miniverso · EMAP',
+    genre: ['Quiz com IA', 'AI quiz'], video: 'dxBlLQV75II',
+    summary: ['Converse com Mariá em uma visita virtual ao Porto do Itaqui.', 'Talk to Mariá on a virtual visit to the Port of Itaqui.'],
+    intro: ['Mariá é a agente de inteligência artificial que conduz o jogo. Ela pergunta sobre regras e curiosidades do porto, ouve as respostas e explica os detalhes que ficaram para trás.', 'Mariá is the AI guide who runs the game. She asks about port rules and trivia, listens to players’ answers and explains details they may have missed.'],
+    topics: [
+      ['globo', 'Porto do Itaqui', 'Port of Itaqui', 'A Miniverso criou o quiz para a Empresa Maranhense de Administração Portuária (EMAP). As situações do porto dão contexto às perguntas.', 'Miniverso created the quiz for Maranhão’s port authority, EMAP. Port activities give context to the questions.'],
+      ['pessoas', 'Presença em VR', 'Presence in VR', 'A personagem ocupa o mesmo espaço virtual que o participante. É possível olhar da bancada para Mariá enquanto ela fala.', 'The character shares the participant’s virtual space. Players can look up from the console and face Mariá as she speaks.'],
+      ['controle', 'Retorno da agente', 'Agent feedback', 'O comentário de Mariá depende da resposta. Assim, a explicação de uma regra aparece enquanto o jogador ainda tem a pergunta em mente.', 'Mariá’s reaction depends on the answer. She can explain a rule while the question is still fresh in the player’s mind.']
+    ]
+  },
+  {
     slug: 'bkverso', title: 'BKVerso', platform: 'VR', studio: 'Burger King do Brasil', year: 2022,
     genre: ['Restaurante virtual', 'Virtual restaurant'], video: 'cqZNKC3rQoc',
     summary: ['Faça o pedido em VR e receba o lanche em casa.', 'Order in VR and get your food delivered at home.'],
@@ -59,7 +106,7 @@ export const projects = [
     intro: ['No Meta Quest, o desafio é pegar cada objeto e acertar a lixeira da categoria correta. A experiência em Unity chegou ao SideQuest em acesso antecipado.', 'On Meta Quest, grab each item and throw it into the right bin. This Unity game launched in early access on SideQuest.'],
     topics: [
       ['controle', 'Arremesso', 'Throwing', 'OpenXR e XR Interaction Toolkit capturam os movimentos dos controles para pegar e soltar cada objeto.', 'OpenXR and the XR Interaction Toolkit track the controllers as the player grabs and releases each object.'],
-      ['estrela', 'Pontuação', 'Scoring', 'A cada arremesso, o jogo confere a categoria do resíduo e mostra o resultado enquanto o relógio continua correndo.', 'After each throw, the game checks the waste category and shows the result as the clock counts down.'],
+      ['estrela', 'Contra o relógio', 'Against the clock', 'A partida dura dois minutos e meio. A esteira acelera duas vezes, aos 49 e aos 98 segundos de jogo.', 'Each round lasts two and a half minutes. The conveyor belt speeds up twice, 49 and 98 seconds into the game.'],
       ['globo', 'Em eventos', 'At events', 'O jogo pode salvar os resultados no dispositivo para sincronizá-los depois com o ranking do evento.', 'Results can be saved on the headset and synchronized later with the event leaderboard.']
     ]
   },
@@ -87,7 +134,12 @@ export const projects = [
     ]
   },
   {
-    slug: 'ayara', title: 'Ayara', platform: 'PC', studio: 'Ayara Healthtech', shots: [1,2],
+    slug: 'ayara', title: 'Ayara', platform: 'PC', studio: 'Ayara Healthtech', shots: [3,1,2],
+    captions: [
+      ['Arte oficial de Ayara', 'Official Ayara artwork'],
+      ['Missão da árvore de problemas', 'Problem tree mission'],
+      ['Ayara no Centro de Inovação', 'Ayara at the Innovation Center']
+    ],
     genre: ['Exploração 3D', '3D exploration'],
     summary: ['Explore um parque tecnológico dedicado à saúde digital.', 'Explore a technology park dedicated to digital health.'],
     intro: ['Ayara guia o jogador pelo Centro de Inovação em Saúde. As missões passam por conversas com especialistas e pela exploração dos espaços do parque.', 'Ayara guides players through the Health Innovation Center. Missions involve talking to specialists and exploring the technology park.'],
@@ -198,11 +250,5 @@ export const projects = [
       ['bandeira', 'Percurso', 'Route', 'A trilha passa por cactos e construções até a casa final, marcada com uma bandeira.', 'The trail winds past cacti and buildings to a finish flag.'],
       ['monitor', 'Interface', 'Interface', 'O placar fica no canto do mapa para deixar o percurso inteiro visível.', 'The score sits in the corner of the map, keeping the route in view.']
     ]
-  },
-  {
-    slug: 'itaquiz', title: 'Itaquiz', platform: 'VR', studio: 'EMAP',
-    genre: ['Quiz em VR', 'VR quiz'], video: 'chXbPhWMeT4',
-    summary: ['Um quiz em realidade virtual para a administração portuária do Maranhão.', 'A virtual reality quiz for Maranhão’s port authority.'],
-    intro: ['Itaquiz é uma experiência 3D para a Empresa Maranhense de Administração Portuária. A demonstração da Miniverso mostra a interface do ponto de vista de quem está usando o headset.', 'Itaquiz is a 3D experience for Empresa Maranhense de Administração Portuária. The Miniverso demo shows the interface from inside the headset.']
   }
 ];

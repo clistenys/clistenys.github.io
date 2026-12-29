@@ -36,7 +36,7 @@ if (catalog) {
   const cards = Array.from(catalog.children);
   const collapsedText = more.firstChild.textContent;
   const expandedText = document.documentElement.lang === 'en' ? 'Show fewer projects ' : 'Mostrar menos ';
-  const limit = 6;
+  const limit = 9;
 
   function display(platform, expanded) {
     let total = 0;
@@ -119,13 +119,77 @@ for (const link of document.querySelectorAll('[data-embed]')) {
     frame.focus();
   });
 }
-for (const shot of document.querySelectorAll('.shots a')) {
-  shot.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-    event.preventDefault();
-    const picture = shot.closest('figure').querySelector('.cover img');
+for (const strip of document.querySelectorAll('.shots')) {
+  const figure = strip.closest('figure');
+  const picture = figure.querySelector('.cover img');
+  const full = figure.querySelector('.full-shot');
+  const shots = [...strip.children];
+  function show(index) {
+    const shot = shots[index];
     picture.src = shot.href;
     picture.alt = shot.getAttribute('aria-label');
-    for (const item of shot.parentElement.children) item.setAttribute('aria-current', String(item === shot));
+    if (full) full.href = shot.href;
+    figure.querySelector('figcaption').textContent = (full ? `${index+1} / ${shots.length} · ` : '') + picture.alt;
+    for (const item of shots) item.setAttribute('aria-current', String(item === shot));
+  }
+  shots.forEach((shot,i) => {
+    shot.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      show(i);
+    });
+    shot.addEventListener('keydown',event => {
+      if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+      event.preventDefault();
+      const next = (i + (event.key === 'ArrowRight' ? 1 : -1) + shots.length) % shots.length;
+      show(next);
+      shots[next].focus({preventScroll:true});
+    });
   });
+  if (full) {
+    for (const link of document.querySelectorAll('[data-photo]')) {
+      link.addEventListener('click', () => show(Number(link.dataset.photo)));
+    }
+  }
+}
+
+// Without JS each collection stays readable as a sequence of articles.
+for (const section of document.querySelectorAll('.collection')) {
+  const list = section.querySelector('.choices');
+  const tabs = [...list.children];
+  const panels = [...section.querySelectorAll('.entry')];
+  function select(index, focus = false) {
+    tabs.forEach((tab,i) => {
+      const active = i === index;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels[i].hidden = !active;
+    });
+    if (focus) tabs[index].focus({preventScroll:true});
+  }
+  tabs.forEach((tab,i) => {
+    const panel = panels[i];
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',tab.id);
+    panel.tabIndex = 0;
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', e => {
+      const next = {ArrowLeft:i-1, ArrowRight:i+1, Home:0, End:tabs.length-1}[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      select((next+tabs.length)%tabs.length, true);
+      document.activeElement.scrollIntoView({block:'nearest'});
+    });
+  });
+  select(0);
+  list.hidden = false;
+  for (const link of document.querySelectorAll(`[data-choice][href="#${section.id}"]`)) {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      select(Number(link.dataset.choice),true);
+      location.hash = section.id;
+      section.scrollIntoView({block:'start'});
+    });
+  }
 }
